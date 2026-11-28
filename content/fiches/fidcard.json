@@ -24,59 +24,83 @@
   },
   "features": [
     {
-      "title": { "fr": "Code prêt pour la caisse", "en": "Checkout-ready code" },
+      "title": {
+        "fr": "Code prêt pour la caisse",
+        "en": "Checkout-ready code"
+      },
       "text": {
         "fr": "Code 128, EAN-13, ITF, Code 39 ou QR code, dessiné en vectoriel pour rester net à toute taille, sur fond blanc et avec les zones blanches requises par les scanners.",
         "en": "Code 128, EAN-13, ITF, Code 39 or QR code, drawn as vectors to stay sharp at any size, on a white background with the quiet zones scanners require."
       }
     },
     {
-      "title": { "fr": "Scan à l'appareil photo", "en": "Camera scan" },
+      "title": {
+        "fr": "Scan à l'appareil photo",
+        "en": "Camera scan"
+      },
       "text": {
         "fr": "Sur Android, on vise la carte et le numéro se remplit tout seul, avec le bon type de code. La saisie au clavier reste toujours possible.",
         "en": "On Android, point the camera at the card and the number fills in by itself, with the right code type. Typing it in is always possible."
       }
     },
     {
-      "title": { "fr": "Luminosité maximale", "en": "Full brightness" },
+      "title": {
+        "fr": "Luminosité maximale",
+        "en": "Full brightness"
+      },
       "text": {
         "fr": "Sur Android, l'écran passe au maximum et reste allumé tant que la carte est affichée, puis revient à la normale.",
         "en": "On Android, the screen goes to full brightness and stays on while the card is shown, then goes back to normal."
       }
     },
     {
-      "title": { "fr": "Grille de mini-cartes", "en": "Mini-card grid" },
+      "title": {
+        "fr": "Grille de mini-cartes",
+        "en": "Mini-card grid"
+      },
       "text": {
         "fr": "Les cartes s'affichent en 2 ou 3 colonnes, avec leur photo ou leur couleur ; une recherche instantanée ignore accents et majuscules.",
         "en": "Cards are shown in 2 or 3 columns, with their photo or colour; instant search ignores accents and capitals."
       }
     },
     {
-      "title": { "fr": "Ordre libre", "en": "Your own order" },
+      "title": {
+        "fr": "Ordre libre",
+        "en": "Your own order"
+      },
       "text": {
         "fr": "Un mode « Organiser » permet de ranger les cartes par glisser-déposer, au doigt comme à la souris.",
         "en": "An “Organise” mode lets you arrange the cards by drag and drop, with a finger or a mouse."
       }
     },
     {
-      "title": { "fr": "Fiche complète", "en": "Full card details" },
+      "title": {
+        "fr": "Fiche complète",
+        "en": "Full card details"
+      },
       "text": {
         "fr": "Photo de la carte, couleur, titulaire, date de validité (signalée une fois dépassée), lien vers le compte en ligne et notes.",
         "en": "Card photo, colour, holder, expiry date (flagged once past), link to the online account and notes."
       }
     },
     {
-      "title": { "fr": "Verrouillage", "en": "App lock" },
+      "title": {
+        "fr": "Verrouillage",
+        "en": "App lock"
+      },
       "text": {
         "fr": "Sur Android, l'appli peut demander l'empreinte ou le code du téléphone à l'ouverture, et se reverrouille après 30 secondes en arrière-plan.",
         "en": "On Android, the app can ask for a fingerprint or the phone's PIN when it opens, and locks again after 30 seconds in the background."
       }
     },
     {
-      "title": { "fr": "Sauvegarde", "en": "Backup" },
+      "title": {
+        "fr": "Sauvegarde dans le cloud",
+        "en": "Cloud backup"
+      },
       "text": {
-        "fr": "Export de toutes les cartes dans un fichier JSON, puis restauration en fusionnant ou en remplaçant ; chaque carte importée est revérifiée.",
-        "en": "Export every card to a JSON file, then restore it by merging or replacing; every imported card is checked again."
+        "fr": "Un fichier de sauvegarde choisi une fois, par exemple dans Google Drive, partagé entre le PC et le téléphone : sauvegarde et restauration en une touche, sauvegarde automatique après chaque modification, copie de secours sur PC (OneDrive). Chaque carte importée est revérifiée.",
+        "en": "A backup file picked once, for instance in Google Drive, shared between the PC and the phone: one-tap backup and restore, automatic backup after every change, and a spare copy on the PC (OneDrive). Every imported card is checked again."
       }
     }
   ],
@@ -121,14 +145,17 @@
       {
         "name": "Kotlin",
         "role": {
-          "fr": "petit plugin Android pour la luminosité de l'écran",
-          "en": "small Android plugin for screen brightness"
+          "fr": "petits plugins Android : luminosité de l’écran et accès durable au fichier de sauvegarde",
+          "en": "small Android plugins: screen brightness and lasting access to the backup file"
         }
       }
     ],
     "sections": [
       {
-        "title": { "fr": "Données validées côté Rust", "en": "Data validated in Rust" },
+        "title": {
+          "fr": "Données validées côté Rust",
+          "en": "Data validated in Rust"
+        },
         "text": {
           "fr": [
             "Toute la logique des données vit dans le backend Rust, indépendante de Tauri et couverte par des tests unitaires : normalisation et validation de chaque champ (clé de contrôle EAN-13, nombre pair de chiffres pour l'ITF, jeu de caractères du Code 39, dates, liens), ajout, modification, réorganisation et réglages.",
@@ -141,18 +168,26 @@
         }
       },
       {
-        "title": { "fr": "Sauvegarde versionnée", "en": "Versioned backup" },
+        "title": {
+          "fr": "Sauvegarde versionnée",
+          "en": "Versioned backup"
+        },
         "text": {
           "fr": [
-            "Le fichier de sauvegarde porte un format et un numéro de version. À l'import, chaque carte est revalidée : un fichier abîmé ou modifié à la main est refusé sans rien changer aux cartes existantes. La fusion garde, pour une même carte, la version modifiée le plus récemment."
+            "Le fichier de sauvegarde porte un format et un numéro de version. À l'import, chaque carte est revalidée : un fichier abîmé ou modifié à la main est refusé sans rien changer aux cartes existantes. La fusion garde, pour une même carte, la version modifiée le plus récemment.",
+            "Le fichier de sauvegarde mémorisé est écrit directement par Rust sur PC (dossier Google Drive ou OneDrive synchronisé) et, sur Android, par un plugin Kotlin qui garde une autorisation d’accès persistante au fichier choisi dans Drive. Les écritures passent par des commandes asynchrones pour ne jamais bloquer l’interface."
           ],
           "en": [
-            "The backup file carries a format name and a version number. On import, every card is validated again: a damaged or hand-edited file is rejected without changing the existing cards. Merging keeps the most recently edited version of each card."
+            "The backup file carries a format name and a version number. On import, every card is validated again: a damaged or hand-edited file is rejected without changing the existing cards. Merging keeps the most recently edited version of each card.",
+            "The remembered backup file is written directly by Rust on the PC (synced Google Drive or OneDrive folder) and, on Android, by a Kotlin plugin that keeps lasting access to the file picked in Drive. Writes go through asynchronous commands so the interface never blocks."
           ]
         }
       },
       {
-        "title": { "fr": "Android natif quand il le faut", "en": "Native Android when needed" },
+        "title": {
+          "fr": "Android natif quand il le faut",
+          "en": "Native Android when needed"
+        },
         "text": {
           "fr": [
             "Le scan s'appuie sur le plugin officiel barcode-scanner (ML Kit) en mode fenêtré : l'interface devient transparente et affiche son propre cadre de visée et un bouton Annuler. Le verrouillage passe par le plugin officiel biometric, avec le code du téléphone en secours.",
