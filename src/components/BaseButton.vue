@@ -10,6 +10,8 @@ const props = defineProps({
   icon: String,
   type: { type: String, default: 'button' },
   disabled: Boolean,
+  // Lien de téléchargement (fichier du site, ex. le CV en PDF).
+  download: Boolean,
 })
 const external = props.href && /^https?:/.test(props.href)
 </script>
@@ -25,6 +27,7 @@ const external = props.href && /^https?:/.test(props.href)
     :rel="external ? 'noopener' : undefined"
     :type="href ? undefined : type"
     :disabled="href ? undefined : disabled"
+    :download="href && download ? '' : undefined"
   >
     <span class="nv-btn__label" :data-label="label"><span>{{ label }}</span></span>
     <span v-if="icon" class="nv-btn__icon" aria-hidden="true"><AppIcon :name="icon" /></span>

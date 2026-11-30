@@ -1,125 +1,307 @@
 {
-  "visible": false,
+  "visible": true,
+  "intro": {
+    "name": "Daniel Hamet",
+    "profile": {
+      "fr": "Technicien de formation Génie des procédés (DUT Génie chimique), avec près de quarante ans chez Solvay/Syensqo. J'ai commencé en supervision de production, puis piloté des équipes et des données de fabrication. Je transforme des besoins métier flous en processus clairs, suivis et exploitables, et je développe mes propres outils, simples et robustes, adaptés aux moyens réels d'une équipe.",
+      "en": "Trained as a process engineering technician (DUT in chemical engineering), with nearly forty years at Solvay/Syensqo. I started in production supervision, then led teams and manufacturing data. I turn vague business needs into clear, tracked and usable processes, and I build my own tools, simple and robust, sized to what a team can really run."
+    },
+    "cv": "/cv/CV_Daniel_HAMET.pdf"
+  },
   "experiences": [
     {
-      "todo": true,
+      "todo": false,
       "period": {
-        "fr": "2022 — aujourd’hui",
-        "en": "2022 — present"
+        "fr": "Juin à décembre 2025",
+        "en": "June to December 2025"
       },
       "role": {
-        "fr": "Intitulé du poste",
-        "en": "Job title"
+        "fr": "Mission de transmission de savoir-faire (7 mois)",
+        "en": "Knowledge transfer assignment (7 months)"
       },
-      "org": "Entreprise",
+      "org": "Syensqo",
       "place": {
-        "fr": "Ville",
-        "en": "City"
+        "fr": "",
+        "en": ""
       },
       "text": {
-        "fr": "Deux lignes sur les missions et ce que vous y avez construit.",
-        "en": "Two lines about your responsibilities and what you built there."
+        "fr": "Rédaction des procédures et formation, le poste étant réparti entre plusieurs personnes.",
+        "en": "Wrote the procedures and trained the people taking over the role, now shared between several colleagues."
+      },
+      "tags": []
+    },
+    {
+      "todo": false,
+      "period": {
+        "fr": "2023 — 2025",
+        "en": "2023 — 2025"
+      },
+      "role": {
+        "fr": "Responsable Data, Service PVDF",
+        "en": "Data Manager, PVDF Department"
+      },
+      "org": "Solvay / Syensqo",
+      "place": {
+        "fr": "",
+        "en": ""
+      },
+      "text": {
+        "fr": "Suivi de la production et clôture de fin de mois.",
+        "en": "Production tracking and month-end closing."
+      },
+      "tags": []
+    },
+    {
+      "todo": false,
+      "period": {
+        "fr": "2015 — 2023",
+        "en": "2015 — 2023"
+      },
+      "role": {
+        "fr": "Responsable Finishing et Magasin, Service PVDF",
+        "en": "Finishing and Warehouse Manager, PVDF Department"
+      },
+      "org": "Solvay",
+      "place": {
+        "fr": "",
+        "en": ""
+      },
+      "text": {
+        "fr": "Spécialiste SAP (WM) et outils de suivi de données ; outil Excel de plans de contrôle, en lien avec Labware.",
+        "en": "SAP (WM) specialist and data-tracking tools; Excel control-plan tool linked with Labware."
       },
       "tags": [
-        "Tag"
+        "SAP WM",
+        "Excel VBA",
+        "Labware"
       ]
     },
     {
-      "todo": true,
+      "todo": false,
       "period": {
-        "fr": "2019 — 2022",
-        "en": "2019 — 2022"
+        "fr": "1998 — 2015",
+        "en": "1998 — 2015"
       },
       "role": {
-        "fr": "Intitulé du poste",
-        "en": "Job title"
+        "fr": "Chef de poste et superviseur TAD, Service PVDF",
+        "en": "Shift Leader and TAD Supervisor, PVDF Department"
       },
-      "org": "Entreprise",
+      "org": "Solvay",
       "place": {
-        "fr": "Ville",
-        "en": "City"
+        "fr": "",
+        "en": ""
       },
       "text": {
-        "fr": "Par exemple : outils de planification de production sous Excel/VBA à partir de données SAP.",
-        "en": "For example: production planning tools in Excel/VBA built on SAP data."
+        "fr": "",
+        "en": ""
       },
-      "tags": [
-        "VBA",
-        "Excel",
-        "SAP"
-      ]
+      "tags": []
+    },
+    {
+      "todo": false,
+      "period": {
+        "fr": "1995 — 1998",
+        "en": "1995 — 1998"
+      },
+      "role": {
+        "fr": "Adjoint chef de poste, Service DCE",
+        "en": "Deputy Shift Leader, DCE Department"
+      },
+      "org": "Solvay",
+      "place": {
+        "fr": "",
+        "en": ""
+      },
+      "text": {
+        "fr": "",
+        "en": ""
+      },
+      "tags": []
+    },
+    {
+      "todo": false,
+      "period": {
+        "fr": "1989 — 1995",
+        "en": "1989 — 1995"
+      },
+      "role": {
+        "fr": "Technicien, Service Environnement",
+        "en": "Technician, Environment Department"
+      },
+      "org": "Solvay",
+      "place": {
+        "fr": "",
+        "en": ""
+      },
+      "text": {
+        "fr": "Gestion de l'élimination des déchets et traitement informatique des analyses pour la DRIRE.",
+        "en": "Managed waste disposal and the computer processing of analyses reported to the regional environment authority (DRIRE)."
+      },
+      "tags": []
+    },
+    {
+      "todo": false,
+      "period": {
+        "fr": "Juillet à novembre 1987",
+        "en": "July to November 1987"
+      },
+      "role": {
+        "fr": "Superviseur d'une chaîne d'automatisme",
+        "en": "Automated Line Supervisor"
+      },
+      "org": "Chaffoteaux et Maury",
+      "place": {
+        "fr": "",
+        "en": ""
+      },
+      "text": {
+        "fr": "",
+        "en": ""
+      },
+      "tags": []
     }
   ],
   "education": [
     {
-      "todo": true,
-      "period": "20XX",
+      "period": "1987",
       "title": {
-        "fr": "Diplôme ou certification",
-        "en": "Degree or certification"
+        "fr": "DUT Génie chimique",
+        "en": "DUT in Chemical Engineering (two-year technical degree)"
       },
-      "org": "École / organisme"
+      "org": "",
+      "text": {
+        "fr": "Stage au CNRS de Rennes sur les transferts de matière en électrochimie. Projet : programme de calcul du nombre de plateaux théoriques d'une colonne à distiller.",
+        "en": "Internship at the CNRS in Rennes on mass transfer in electrochemistry. Project: a program computing the number of theoretical plates of a distillation column."
+      },
+      "todo": false
+    },
+    {
+      "period": "1984",
+      "title": {
+        "fr": "Baccalauréat F7 (Biochimie)",
+        "en": "French baccalaureate F7 (Biochemistry)"
+      },
+      "org": "",
+      "text": {
+        "fr": "Stage à la Chambre d'agriculture des Côtes-d'Armor, contrôle laitier.",
+        "en": "Internship at the Côtes-d'Armor Chamber of Agriculture, milk recording."
+      },
+      "todo": false
     }
   ],
   "skills": [
     {
       "group": {
-        "fr": "Langages",
+        "fr": "Data et reporting",
+        "en": "Data and reporting"
+      },
+      "items": [
+        {
+          "fr": "Structuration de données",
+          "en": "Data structuring"
+        },
+        {
+          "fr": "Excel VBA avancé",
+          "en": "Advanced Excel VBA"
+        },
+        {
+          "fr": "Suivi de production",
+          "en": "Production tracking"
+        },
+        {
+          "fr": "Clôture mensuelle",
+          "en": "Month-end closing"
+        },
+        "SEEQ"
+      ]
+    },
+    {
+      "group": {
+        "fr": "ERP et systèmes",
+        "en": "ERP and systems"
+      },
+      "items": [
+        "SAP (WM)",
+        "Labware"
+      ]
+    },
+    {
+      "group": {
+        "fr": "Amélioration continue",
+        "en": "Continuous improvement"
+      },
+      "items": [
+        "Manufacturing excellence",
+        {
+          "fr": "Plans de contrôle",
+          "en": "Control plans"
+        },
+        {
+          "fr": "Documentation de process",
+          "en": "Process documentation"
+        }
+      ]
+    },
+    {
+      "group": {
+        "fr": "Développement",
+        "en": "Development"
+      },
+      "items": [
+        {
+          "fr": "Applications de bureau (Tauri)",
+          "en": "Desktop apps (Tauri)"
+        },
+        "Rust",
+        "Vue.js",
+        "TypeScript",
+        {
+          "fr": "Outils assistés par IA (Claude Code)",
+          "en": "AI-assisted tools (Claude Code)"
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "label": {
+        "fr": "Mobilité",
+        "en": "Location"
+      },
+      "value": {
+        "fr": "Bassin dolois, bassin briochin",
+        "en": "Dole (Jura) and Saint-Brieuc areas"
+      }
+    },
+    {
+      "label": {
+        "fr": "Langues",
         "en": "Languages"
       },
-      "items": [
-        "Rust",
-        "TypeScript",
-        "JavaScript",
-        "VBA"
-      ]
+      "value": {
+        "fr": "Anglais : compréhension écrite courante, orale si le débit est lent",
+        "en": "English: fluent reading, spoken when the pace is slow"
+      }
     },
     {
-      "group": {
-        "fr": "Interfaces",
-        "en": "Front-end"
+      "label": {
+        "fr": "Centres d'intérêt",
+        "en": "Interests"
       },
-      "items": [
-        "Vue 3",
-        "Pinia",
-        "Vite",
-        "HTML / CSS",
-        "Canvas"
-      ]
+      "value": {
+        "fr": "Musique, marche, natation, tennis de table",
+        "en": "Music, walking, swimming, table tennis"
+      }
     },
     {
-      "group": {
-        "fr": "Applications de bureau",
-        "en": "Desktop apps"
+      "label": {
+        "fr": "Permis",
+        "en": "Driving licence"
       },
-      "items": [
-        "Tauri 2",
-        "API Win32",
-        "Installateurs NSIS"
-      ]
-    },
-    {
-      "group": {
-        "fr": "Sécurité",
-        "en": "Security"
-      },
-      "items": [
-        "Argon2id",
-        "XChaCha20-Poly1305"
-      ]
-    },
-    {
-      "group": {
-        "fr": "Outils",
-        "en": "Tooling"
-      },
-      "items": [
-        "Git",
-        "GitHub Actions",
-        "Vitest",
-        "Excel",
-        "SAP"
-      ]
+      "value": {
+        "fr": "Permis B",
+        "en": "Category B"
+      }
     }
   ]
 }
