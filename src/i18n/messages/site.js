@@ -33,6 +33,8 @@ export default {
       education: 'Formation',
       skills: 'Compétences',
       todo: 'à compléter',
+      cv: 'Télécharger mon CV',
+      more: 'Informations',
     },
     filters: {
       label: 'Filtrer les projets',
@@ -109,6 +111,8 @@ export default {
       education: 'Education',
       skills: 'Skills',
       todo: 'to fill in',
+      cv: 'Download my CV (French)',
+      more: 'More about me',
     },
     filters: {
       label: 'Filter projects',
