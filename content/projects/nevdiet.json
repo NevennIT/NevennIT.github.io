@@ -1,0 +1,31 @@
+{
+  "id": "nevdiet",
+  "order": 35,
+  "title": "NevDiet",
+  "year": "2026",
+  "type": "desktop",
+  "status": "in-progress",
+  "feature": false,
+  "description": {
+    "fr": "Planificateur de menus de la semaine qui suit un plan nutritionnel : glisser-déposer, règles qui avertissent ou bloquent, assiette santé, liste de courses par rayon. Tout reste sur le PC.",
+    "en": "Weekly meal planner that follows a nutrition plan: drag and drop, rules that warn or block, healthy plate, shopping list by aisle. Everything stays on the PC."
+  },
+  "tags": [
+    "Rust",
+    "Tauri",
+    "Vue.js",
+    "TypeScript",
+    "SQLite"
+  ],
+  "images": [
+    "/projects/nevdiet-1.webp",
+    "/projects/nevdiet-2.webp",
+    "/projects/nevdiet-3.webp",
+    "/projects/nevdiet-4.webp"
+  ],
+  "repo": "NevennIT/NevDiet",
+  "publicRepo": false,
+  "download": {
+    "mode": "soon"
+  }
+}
