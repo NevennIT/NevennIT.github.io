@@ -1,0 +1,108 @@
+{
+  "id": "nevdiet",
+  "tagline": {
+    "fr": "Prépare les menus de la semaine en suivant un plan nutritionnel, et en tire la liste de courses.",
+    "en": "Plans the week's meals by following a nutrition plan, and turns them into a shopping list."
+  },
+  "platforms": [
+    "Windows"
+  ],
+  "overview": {
+    "fr": [
+      "Un bilan diététique donne des repères : quatre éléments par repas, un légume au déjeuner et au dîner, deux fruits par jour, des féculents complets, une source de protéine au petit-déjeuner… Les appliquer semaine après semaine demande de tout garder en tête. NevDiet les transforme en règles et aide à composer les menus de la semaine.",
+      "La semaine est une grille jours × repas où l'on glisse des catégories (« féculent », « source de lipide »), des produits ou des recettes. Une catégorie déposée propose les produits adaptés, classés selon le plan. Les règles s'affichent en écarts discrets ou bloquent un ajout, au choix, et une assiette santé montre la répartition ½ légumes, ¼ féculent, ¼ protéine de chaque repas.",
+      "La liste de courses se calcule à partir de la semaine, rayon par rayon, en tenant compte de ce qui est déjà à la maison. Recettes, catalogue de produits, profils et exclusions (allergies, aliments refusés) complètent l'ensemble.",
+      "Les données sont des informations de santé : elles restent sur l'ordinateur, sans compte, sans cloud et sans statistiques d'utilisation. L'application ne donne pas d'avis médical ; ses signalements sont informatifs. Elle est en développement, sans version publiée."
+    ],
+    "en": [
+      "A dietary assessment gives guidelines: four items per meal, a vegetable at lunch and dinner, two pieces of fruit a day, wholegrain starches, a protein source at breakfast… Applying them week after week means keeping all of it in mind. NevDiet turns them into rules and helps put together the week's meals.",
+      "The week is a days × meals grid where you drop categories (\"starch\", \"fat source\"), products or recipes. A dropped category offers suitable products, ranked by the plan. Rules show up as discreet deviations or block an addition, as you choose, and a healthy plate shows the ½ vegetables, ¼ starch, ¼ protein balance of each meal.",
+      "The shopping list is computed from the week, aisle by aisle, taking into account what is already at home. Recipes, a product catalog, profiles and exclusions (allergies, refused foods) complete the whole.",
+      "The data is health information: it stays on the computer, with no account, no cloud and no usage statistics. The app gives no medical advice; its warnings are informative. It is under development, with no published release yet."
+    ]
+  },
+  "features": [
+    {
+      "title": { "fr": "Grille de la semaine", "en": "Week grid" },
+      "text": {
+        "fr": "Vue semaine et vue jour, de la collation au dîner. Glisser-déposer depuis une palette (catégories, sources de glucide, protéine ou lipide, aliments, recettes par famille), entre les cases ou pour réordonner ; annuler et rétablir.",
+        "en": "Week and day views, from morning snack to dinner. Drag and drop from a palette (categories, carb, protein or fat sources, foods, recipes by family), between cells or to reorder; undo and redo."
+      }
+    },
+    {
+      "title": { "fr": "Règles du plan", "en": "Plan rules" },
+      "text": {
+        "fr": "Une règle par fonction pure : nombre de repas, éléments par repas, fruits par jour, composition du petit-déjeuner et des collations, aliments à limiter… Chaque règle avertit ou bloque ; un ajout bloqué propose d'annuler, de remplacer un élément ou d'ajouter quand même. Le plan se règle, s'enrichit de règles personnelles et s'exporte en JSON.",
+        "en": "One pure function per rule: number of meals, items per meal, fruit per day, breakfast and snack composition, foods to limit… Each rule warns or blocks; a blocked addition offers to cancel, replace an item or add it anyway. The plan can be tuned, extended with custom rules and exported as JSON."
+      }
+    },
+    {
+      "title": { "fr": "Assiette santé", "en": "Healthy plate" },
+      "text": {
+        "fr": "Pour le déjeuner et le dîner, l'assiette se remplit à mesure : zone pleine quand un produit est choisi, hachurée en couleur quand il reste à choisir, hachurée en gris quand elle manque.",
+        "en": "For lunch and dinner the plate fills up as you go: solid when a product is chosen, hatched in colour while it is still to choose, hatched in grey when it is missing."
+      }
+    },
+    {
+      "title": { "fr": "Liste de courses", "en": "Shopping list" },
+      "text": {
+        "fr": "Quantités additionnées par produit et ingrédients des recettes à l'échelle des portions, rangés par rayon. Stock « en partie » ou « à la maison », produits toujours à la maison, jours à cocher, ajouts à la main, copie en texte et impression.",
+        "en": "Quantities added up per product and recipe ingredients scaled to the servings, sorted by aisle. \"Partly\" or \"at home\" stock, always-at-home products, days to keep, manual additions, plain-text copy and printing."
+      }
+    },
+    {
+      "title": { "fr": "Recettes et catalogue", "en": "Recipes and catalog" },
+      "text": {
+        "fr": "Éditeur de recettes, mise à l'échelle des portions, partage en fichier. Catalogue de produits modifiable ; un produit retiré reste visible dans les repas qui l'utilisent.",
+        "en": "Recipe editor, serving scaling, sharing as a file. Editable product catalog; a removed product stays visible in the meals that use it."
+      }
+    },
+    {
+      "title": { "fr": "Profils, exclusions et sauvegarde", "en": "Profiles, exclusions and backup" },
+      "text": {
+        "fr": "Plusieurs profils, chacun avec son plan. Une allergie masque et bloque ce qui la contient ; un aliment refusé reste proposé, grisé. Sauvegarde complète en un fichier, restauration contrôlée en une seule transaction après une copie automatique.",
+        "en": "Several profiles, each with its own plan. An allergy hides and blocks what contains it; a refused food is still offered, greyed out. Full backup in one file, checked restore in a single transaction after an automatic copy."
+      }
+    }
+  ],
+  "roadmap": [
+    {
+      "fr": "Première version installable pour Windows.",
+      "en": "First installable release for Windows."
+    },
+    {
+      "fr": "Remplir un produit depuis Open Food Facts, uniquement si on l'active (seul le texte recherché serait envoyé).",
+      "en": "Filling a product from Open Food Facts, only when switched on (only the search text would be sent)."
+    }
+  ],
+  "tech": {
+    "stack": [
+      { "name": "Rust", "role": { "fr": "stockage, migrations, sauvegarde et restauration", "en": "storage, migrations, backup and restore" } },
+      { "name": "SQLite (rusqlite)", "role": { "fr": "base locale, suppression douce, horodatages prêts pour une synchronisation", "en": "local database, soft deletion, timestamps ready for a future sync" } },
+      { "name": "Tauri 2", "role": { "fr": "application de bureau, dialogues de fichiers", "en": "desktop app, file dialogs" } },
+      { "name": "Vue 3 + TypeScript", "role": { "fr": "interface et noyau de logique pur, testé", "en": "interface and pure, tested logic core" } },
+      { "name": "Pinia, Naive UI", "role": { "fr": "état et composants", "en": "state and components" } },
+      { "name": "vue-draggable-plus", "role": { "fr": "glisser-déposer", "en": "drag and drop" } },
+      { "name": "Vitest, cargo test", "role": { "fr": "près de 400 tests", "en": "close to 400 tests" } }
+    ],
+    "sections": [
+      {
+        "title": { "fr": "Architecture", "en": "Architecture" },
+        "text": {
+          "fr": [
+            "Le métier (règles, assiette, courses, portions, suggestions) est du TypeScript sans Vue ni Tauri, branché par des interfaces : moteur de règles, catalogue, dépôts, source de suggestions. Les mêmes écrans tournent sur SQLite dans l'application de bureau et sur un stockage en mémoire dans le navigateur, pour les tests et l'aperçu.",
+            "Chaque règle est une fonction pure avec son test. Une modification bloquée est simulée avant d'être appliquée : si elle ajoute un écart bloquant, elle attend la décision, et un déplacement refusé laisse l'élément à sa place.",
+            "Côté Rust, chaque enregistrement ne change sa date de modification que si une valeur change vraiment, et les suppressions sont douces : la base est prête pour une synchronisation future. La restauration d'une sauvegarde remplace tout dans une seule transaction, après une copie des données actuelles."
+          ],
+          "en": [
+            "The domain (rules, plate, shopping, servings, suggestions) is TypeScript without Vue or Tauri, plugged in through interfaces: rule engine, catalog, repositories, suggestion source. The same screens run on SQLite in the desktop app and on in-memory storage in the browser, for tests and previews.",
+            "Each rule is a pure function with its own test. A blocked change is simulated before it is applied: if it adds a blocking deviation it waits for a decision, and a refused move leaves the item where it was.",
+            "On the Rust side, a record only changes its modification date when a value really changes, and deletions are soft: the database is ready for a future sync. Restoring a backup replaces everything in a single transaction, after copying the current data."
+          ]
+        }
+      }
+    ]
+  },
+  "history": [],
+  "media": []
+}
