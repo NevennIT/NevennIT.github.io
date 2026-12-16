@@ -12,13 +12,13 @@
       "Le projet part d'un outil Excel écrit en VBA en 2021 pour un atelier de fabrication : à partir d'une extraction de l'ERP (SAP), des macros dessinaient les ordres de fabrication en rectangles sur une feuille de planning, avec une ligne par jour et une colonne par ligne de production.",
       "Gantt-V reprend cette idée dans une application de bureau qui n'est plus liée à un fichier précis. Elle lit une extraction quelconque (Excel, ODS ou CSV), devine quelles colonnes portent le groupe, le début, la fin et l'identifiant de chaque ligne, puis construit un Gantt vertical : le temps descend à gauche, chaque valeur du groupe devient une colonne, chaque ligne de l'extraction devient un bloc. Les chevauchements sont signalés en rouge.",
       "Le planning se réorganise ensuite à la souris (déplacer, redimensionner, pousser les blocs suivants, verrouiller), accepte des blocs ajoutés à la main comme les arrêts ou les nettoyages, et se met à jour avec une nouvelle extraction sans perdre les modifications manuelles. Il s'exporte en PDF, en Excel, en image ou en page web autonome.",
-      "L'application est en développement, dans un contexte industriel, et n'a pas encore de version publiée."
+      "Gantt-V est disponible sous forme d'installateur Windows depuis la version 0.2.0 (décembre 2026). Il s'utilise gratuitement pendant un mois avec toutes ses fonctions, puis passe en lecture seule (les plannings s'ouvrent et se consultent) jusqu'à la saisie d'une clé de licence."
     ],
     "en": [
       "The project started as an Excel tool written in VBA in 2021 for a manufacturing workshop: from an ERP export (SAP), macros drew the production orders as rectangles on a schedule sheet, one row per day and one column per production line.",
       "Gantt-V carries that idea over to a desktop app that is no longer tied to one specific file. It reads any export (Excel, ODS or CSV), guesses which columns hold the group, the start, the end and the id of each row, then builds a vertical Gantt chart: time runs down the left side, each group value becomes a column, each row of the export becomes a block. Overlaps are flagged in red.",
       "The schedule can then be rearranged with the mouse (move, resize, push the following blocks, lock), takes blocks added by hand such as stops or cleanings, and can be updated with a new export without losing manual changes. It exports to PDF, Excel, an image or a standalone web page.",
-      "The app is under development, in an industrial setting, and has no published release yet."
+      "Gantt-V has been available as a Windows installer since version 0.2.0 (December 2026). It is free to use for one month with every feature, then switches to read-only (plannings can still be opened and viewed) until a license key is entered."
     ]
   },
   "features": [
@@ -120,6 +120,16 @@
       "text": {
         "fr": "PDF vectoriel avec texte sélectionnable, vue d'impression (format, découpage par jour, semaine ou mois, légende, niveaux de gris, choix des pages), image PNG, classeur Excel avec le planning dessiné en formes et une feuille de données reliées par des liens, et page HTML autonome avec zoom, recherche et détail des blocs.",
         "en": "Vector PDF with selectable text, a print view (paper size, split by day, week or month, legend, greyscale, page selection), PNG image, an Excel workbook with the schedule drawn as shapes plus a data sheet linked to it, and a standalone HTML page with zoom, search and block details."
+      }
+    },
+    {
+      "title": {
+        "fr": "Essai et licence",
+        "en": "Trial and license"
+      },
+      "text": {
+        "fr": "Un mois d'essai complet à partir du premier lancement, puis lecture seule : on ouvre et on consulte ses plannings, sans import, modification, enregistrement ni export. Une clé de licence signée (Ed25519), vérifiée hors ligne, débloque la version complète ; reculer l'horloge ou modifier les dates de l'essai ne le relance pas.",
+        "en": "A full one-month trial from the first launch, then read-only: plannings can be opened and viewed, with no import, editing, saving or export. A signed license key (Ed25519), checked offline, unlocks the full version; moving the clock back or editing the trial dates does not restart it."
       }
     }
   ],

@@ -68,6 +68,10 @@ const fileMeta = computed(() => {
 
     <template v-if="dl && dl.releases && file">
       <p v-if="fileMeta" class="nv-actions__meta label">{{ fileMeta }}</p>
+      <p v-if="dl.trialDays" class="nv-actions__note small">
+        <svg class="nv-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9" /></svg>
+        <span>{{ t('modal.trial', { n: dl.trialDays }) }}</span>
+      </p>
       <p class="nv-actions__note small">
         <svg class="nv-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 20h19zM12 10v4.5M12 17.5v.01" /></svg>
         <span>{{ t('modal.smartscreen') }}</span>

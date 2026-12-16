@@ -13,14 +13,15 @@
 //   images       captures 16:10 dans public/projects/ (PNG/JPG convertis en WebP au déploiement)
 //   repo         'NevennIT/<dépôt>' : lu au build pour la version latest et le changelog (dépôts privés compris)
 //   publicRepo   true si le dépôt est public : la fiche affiche alors un lien vers le code
-//   download     { mode: 'none' | 'free' | 'soon' | 'buy', releases, asset, buy }
+//   download     { mode: 'none' | 'free' | 'soon' | 'buy', releases, asset, buy, trialDays }
+//                trialDays : essai gratuit de n jours puis clé de licence (affiché sous le bouton « Télécharger »)
 
 const files = import.meta.glob('/content/projects/*.json', { eager: true, import: 'default' })
 
-// Ancien format des téléchargements, attendu par la fiche : null | { releases, asset } | { soon: true } | { buy }.
+// Ancien format des téléchargements, attendu par la fiche : null | { releases, asset, trialDays } | { soon: true } | { buy }.
 function download(d) {
   if (!d || d.mode === 'none') return null
-  if (d.mode === 'free' && d.releases) return { releases: d.releases, asset: d.asset || '' }
+  if (d.mode === 'free' && d.releases) return { releases: d.releases, asset: d.asset || '', trialDays: d.trialDays || 0 }
   if (d.mode === 'buy' && d.buy) return { buy: d.buy }
   if (d.mode === 'soon') return { soon: true }
   return null
