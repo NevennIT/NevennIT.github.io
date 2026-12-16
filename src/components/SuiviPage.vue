@@ -33,7 +33,7 @@ const apps = computed(() => projects.map((p) => {
   const latest = list[0] || pubList[0] || null
   return {
     id: p.id, title: p.title, repo: p.repo, pub, latest,
-    button: !p.download ? 'Aucun' : p.download.releases ? 'Téléchargement gratuit' : p.download.buy ? 'Achat' : 'Bientôt disponible',
+    button: !p.download ? 'Aucun' : p.download.releases ? (p.download.trialDays ? 'Essai gratuit (' + p.download.trialDays + ' j)' : 'Téléchargement gratuit') : p.download.buy ? 'Achat' : 'Bientôt disponible',
     publicLag: pub && list[0] && pubList[0] && pubList[0].tag !== list[0].tag ? pubList[0].tag : '',
   }
 }))
