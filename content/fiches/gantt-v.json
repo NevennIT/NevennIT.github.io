@@ -333,6 +333,20 @@
   ],
   "media": [
     {
+      "type": "youtube",
+      "image": "",
+      "video": "",
+      "poster": "",
+      "id": {
+        "fr": "Z2gVNtJ_U-8",
+        "en": "EpFXUsZQMLo"
+      },
+      "caption": {
+        "fr": "Présentation de Gantt-V en vidéo.",
+        "en": "Gantt-V video walkthrough."
+      }
+    },
+    {
       "type": "image",
       "image": "/projects/Excel-Schedule-1.webp",
       "video": "",

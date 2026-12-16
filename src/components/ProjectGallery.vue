@@ -50,7 +50,7 @@ const isVideo = (it) => it.type === 'video' || it.type === 'youtube' || it.type 
       <div v-else class="nv-carousel__track" :style="{ '--i': current }">
         <div
           v-for="(it, i) in items"
-          :key="(it.src || it.id) + i"
+          :key="(it.src || tr(it.id)) + i"
           class="nv-carousel__slide nv-gallery__slide"
           :class="{ 'is-active': i === current }"
           :aria-hidden="i === current ? undefined : 'true'"

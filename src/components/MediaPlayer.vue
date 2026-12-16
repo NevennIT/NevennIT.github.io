@@ -8,6 +8,7 @@ import '../styles/modal.css'
 // S'insère comme diapositive du média d'en-tête ou dans le contenu. `active` à false : pause et façade remise.
 const props = defineProps({
   // { type: 'video', src, poster?, caption?, muted? } | { type: 'youtube', id, poster?, caption? } | { type: 'vimeo', id, poster?, caption? }
+  // `id` peut être bilingue, { fr, en } : une vidéo par langue (repli sur le français).
   media: { type: Object, required: true },
   active: { type: Boolean, default: true },
   title: { type: String, default: '' },
@@ -17,9 +18,10 @@ const video = ref(null)
 const loaded = ref(false)
 
 const caption = computed(() => tr(props.media.caption) || props.title)
-// Identifiants contrôlés avant d'entrer dans une URL.
-const ytId = computed(() => (props.media.type === 'youtube' && /^[\w-]{6,20}$/.test(props.media.id) ? props.media.id : ''))
-const vimeoId = computed(() => (props.media.type === 'vimeo' && /^\d{3,12}$/.test(String(props.media.id)) ? String(props.media.id) : ''))
+// Identifiant de la langue courante, contrôlé avant d'entrer dans une URL.
+const mediaId = computed(() => String(tr(props.media.id) ?? ''))
+const ytId = computed(() => (props.media.type === 'youtube' && /^[\w-]{6,20}$/.test(mediaId.value) ? mediaId.value : ''))
+const vimeoId = computed(() => (props.media.type === 'vimeo' && /^\d{3,12}$/.test(mediaId.value) ? mediaId.value : ''))
 const embed = computed(() => !!(ytId.value || vimeoId.value))
 const provider = computed(() => (ytId.value ? 'YouTube' : 'Vimeo'))
 // Vignette YouTube 16:9 sans bandes (hq720), repli sur hqdefault si la vidéo n'en a pas.
@@ -37,6 +39,8 @@ function pause() {
 }
 
 watch(() => props.active, (on) => { if (!on) pause() })
+// Changement de langue : la vidéo de l'autre langue repart de sa vignette.
+watch(mediaId, () => { loaded.value = false; thumbFallback.value = false })
 onBeforeUnmount(pause)
 defineExpose({ pause })
 </script>

@@ -267,6 +267,14 @@
 ]</pre>
 <p>Pour Vimeo, même chose avec <code>"type": "vimeo"</code>. La vidéo ne se charge qu'au clic du visiteur.</p>
 
+<h3>Une vidéo différente par langue</h3>
+<p>Si la vidéo existe en français et en anglais, donne les deux identifiants dans <code>id</code> : le visiteur voit celle de la langue choisie, et la vidéo change quand il passe d'une langue à l'autre. Sans version anglaise, la vidéo française est montrée dans les deux langues.</p>
+<pre>{
+  <span class="k">"type"</span>: <span class="s">"youtube"</span>,
+  <span class="k">"id"</span>: { <span class="k">"fr"</span>: <span class="s h">"Z2gVNtJ_U-8"</span>, <span class="k">"en"</span>: <span class="s h">"EpFXUsZQMLo"</span> },
+  <span class="k">"caption"</span>: { <span class="k">"fr"</span>: <span class="s">"Présentation de Gantt-V en vidéo."</span>, <span class="k">"en"</span>: <span class="s">"Gantt-V video walkthrough."</span> }
+}</pre>
+
 <h3>Un fichier vidéo (courte démo, 20 Mo au plus)</h3>
 <p>Dépose le fichier MP4 dans <code>public/projects/videos/</code>, puis :</p>
 <pre>{
