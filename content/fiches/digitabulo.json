@@ -12,13 +12,13 @@
       "Digitabulo gère une collection de dés à coudre. Il a été conçu pour une vraie collection de plus d'un millier de pièces, jusque-là suivie dans un tableur Excel.",
       "Chaque dé a sa fiche : numéro d'inventaire, dimensions, fabricant ou poinçon, pays, ville et région d'origine, époque, matières, décors, provenance, prix payé, valeur estimée, état, emplacement, photos et historique des changements. La collection s'affiche en grille, en tableau ou en liste, avec une recherche plein texte, des filtres à facettes et des tris rapides.",
       "Une base est un dossier autonome (une base SQLite, les photos et les sauvegardes), facile à copier ou à sauvegarder. Il n'y a pas de chiffrement : seulement un verrou par mot de passe, facultatif, pour éviter les modifications par mégarde.",
-      "La version 0.2.0 est construite (installateurs NSIS et MSI). Depuis, un visualiseur 3D reconstitue la forme et l'aspect d'un dé à partir de photos prises en tournant autour. L'interface n'existe qu'en français pour l'instant."
+      "La version 0.3.0 est construite (installateurs NSIS et MSI). Elle apporte un visualiseur 3D, qui reconstitue la forme et l'aspect d'un dé à partir de photos prises en tournant autour. L'interface n'existe qu'en français pour l'instant."
     ],
     "en": [
       "Digitabulo manages a collection of sewing thimbles. It was built for a real collection of more than a thousand pieces that had been kept in an Excel spreadsheet until then.",
       "Each thimble has its record: inventory number, dimensions, maker or hallmark, country, city and region of origin, era, materials, decorations, provenance, price paid, estimated value, condition, storage place, photos and a history of changes. The collection is shown as a grid, a table or a list, with full-text search, faceted filters and quick sorts.",
       "A database is a self-contained folder (a SQLite database, the photos and the backups), easy to copy or back up. There is no encryption: only an optional password lock, to prevent accidental changes.",
-      "Version 0.2.0 is built (NSIS and MSI installers). Since then, a 3D viewer rebuilds the shape and look of a thimble from photos taken all around it. The interface is French only for now."
+      "Version 0.3.0 is built (NSIS and MSI installers). It brings a 3D viewer, which rebuilds the shape and look of a thimble from photos taken all around it. The interface is French only for now."
     ]
   },
   "features": [
